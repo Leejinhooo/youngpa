@@ -928,44 +928,7 @@ const FestivalBoothSystem = () => {
                   </div>
                 </div>
                 <div className="bg-white bg-opacity-95 rounded-2xl p-4 text-center">
-                  <p className="text-xl font-bold text-gray-800">뜨끈바삭 호떡 먹고</p>
-                  <p className="text-xl font-bold text-gray-800">축제 더 신나게 즐기자!</p>
-                </div>
-              </div>
-
-              {/* 이벤트 2 */}
-              <div className="bg-gradient-to-r from-red-500 to-pink-500 rounded-2xl p-5 shadow-lg">
-                <h3 className="text-2xl font-bold text-white mb-2">🔍 범인은 바로 너!</h3>
-                <div className="bg-white bg-opacity-90 rounded-xl p-4 space-y-2">
-                  <p className="text-sm font-semibold text-red-600">📍 영파관 1층 포토부스 옆</p>
-                  <p className="text-sm text-gray-800 leading-relaxed">
-                    영파여고의 금괴가 사라졌다?! 범인을 찾아라! (교사 2명) 
-                    힌트는 크라임 씬에 숨어있어요. 정확하게! 많이! 빨리 찾을수록 
-                    <span className="font-bold text-yellow-600"> 경품 당첨 확률 UP!</span>
-                  </p>
-                </div>
-              </div>
-
-              {/* 이벤트 3 */}
-              <div className="bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl p-5 shadow-lg">
-                <h3 className="text-2xl font-bold text-white mb-2">🏆 우리 반이 최고야!</h3>
-                <div className="bg-white bg-opacity-90 rounded-xl p-4 space-y-2">
-                  <p className="text-sm font-semibold text-blue-600">📍 영파관 2층 복도</p>
-                  <p className="text-sm text-gray-800 leading-relaxed">
-                    우리 반의 매력을 뽐내라! '우리 반이 최고야!' 작품 전시. 
-                    교사투표로 <span className="font-bold text-yellow-600">TOP 3</span>를 뽑아요. 
-                    순위에 오른 반은 큐티뽀짝 상품 <span className="font-bold text-yellow-600">GET!</span>
-                  </p>
-                </div>
-              </div>
-
-              {/* 이벤트 4 */}
-              <div className="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl p-5 shadow-lg">
-                <h3 className="text-2xl font-bold text-white mb-2">👤 WHO ARE YOU?</h3>
-                <div className="bg-white bg-opacity-90 rounded-xl p-4 space-y-2">
-                  <p className="text-sm font-semibold text-indigo-600">📍 동암관 2층 학년운영부 게시판</p>
-                  <p className="text-sm text-gray-800 leading-relaxed">
-                    "이 그림...설마 000썜?!" 교사 10명을 캐리커처로 표현! 
+                  <p className="text-xl font-bold text-gray쌤?!" 교사 10명을 캐리커처로 표현! 
                     누구인지 맞혀보세요! <span className="font-bold text-yellow-600">5명 이상 맞추면</span> 추첨으로 선물을!
                   </p>
                 </div>
